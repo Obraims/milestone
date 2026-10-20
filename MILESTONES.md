@@ -93,3 +93,4 @@
 - [x] Milestone 93: Pull Shark Gold automated collaboration step.
 - [x] Milestone 94: Pull Shark Gold automated collaboration step.
 - [x] Milestone 95: Pull Shark Gold automated collaboration step.
+- [x] Milestone 96: Pull Shark Gold automated collaboration step.
