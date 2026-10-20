@@ -22,3 +22,4 @@
 - Gold Milestone 22: Advanced collaborative pair achievement at 2026-10-21 00:31:10
 - Gold Milestone 23: Advanced collaborative pair achievement at 2026-10-21 00:31:29
 - Gold Milestone 24: Advanced collaborative pair achievement at 2026-10-21 00:31:49
+- [x] Milestone 25: Pull Shark Gold automated collaboration step.
