@@ -29,3 +29,4 @@
 - [x] Milestone 29: Pull Shark Gold automated collaboration step.
 - [x] Milestone 30: Pull Shark Gold automated collaboration step.
 - [x] Milestone 31: Pull Shark Gold automated collaboration step.
+- [x] Milestone 32: Pull Shark Gold automated collaboration step.
