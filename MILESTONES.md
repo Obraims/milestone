@@ -84,3 +84,4 @@
 - [x] Milestone 84: Pull Shark Gold automated collaboration step.
 - [x] Milestone 85: Pull Shark Gold automated collaboration step.
 - [x] Milestone 86: Pull Shark Gold automated collaboration step.
+- [x] Milestone 87: Pull Shark Gold automated collaboration step.
