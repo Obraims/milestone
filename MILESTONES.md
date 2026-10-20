@@ -75,3 +75,4 @@
 - [x] Milestone 75: Pull Shark Gold automated collaboration step.
 - [x] Milestone 76: Pull Shark Gold automated collaboration step.
 - [x] Milestone 77: Pull Shark Gold automated collaboration step.
+- [x] Milestone 78: Pull Shark Gold automated collaboration step.
